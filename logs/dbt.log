@@ -1,0 +1,109 @@
+[0m22:19:20.804535 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x104484ec0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1053e3750>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1053e3890>]}
+
+
+============================== 22:19:20.808183 | c8ca0870-1c9a-4f31-8a92-d33af9fedb24 ==============================
+[0m22:19:20.808183 [info ] [MainThread]: Running with dbt=1.11.7
+[0m22:19:20.808599 [debug] [MainThread]: running dbt with arguments {'warn_error': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'introspect': 'True', 'log_cache_events': 'False', 'profiles_dir': '/Users/mac/.dbt', 'write_json': 'True', 'version_check': 'True', 'indirect_selection': 'eager', 'log_format': 'default', 'no_print': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'fail_fast': 'False', 'invocation_command': 'dbt run --models bronze', 'printer_width': '80', 'cache_selected_only': 'False', 'quiet': 'False', 'send_anonymous_usage_stats': 'True', 'static_parser': 'True', 'empty': 'False', 'debug': 'False', 'target_path': 'None', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m22:19:20.808934 [warn ] [MainThread]: [[33mWARNING[0m]: Deprecated functionality
+Usage of `--models`, `--model`, and `-m` is deprecated in favor of `--select` or
+`-s`.
+[0m22:19:20.809172 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'deprecation', 'label': 'c8ca0870-1c9a-4f31-8a92-d33af9fedb24', 'property_': 'warn', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1054050f0>]}
+[0m22:19:20.809591 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path /Users/mac/Desktop/newnewmew/dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m22:19:20.809907 [warn ] [MainThread]: [[33mWARNING[0m][DeprecationsSummary]: Deprecated functionality
+Summary of encountered deprecations:
+- ModelParamUsageDeprecation: 1 occurrence
+To see all deprecation instances instead of just the first occurrence of each,
+run command again with the `--show-all-deprecations` flag. You may also need to
+run with `--no-partial-parse` as some deprecations are only encountered during
+parsing.
+[0m22:19:20.815736 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": false, "command_wall_clock_time": 0.061921377, "process_in_blocks": "0", "process_kernel_time": 0.164385, "process_mem_max_rss": "109068288", "process_out_blocks": "0", "process_user_time": 0.894734}
+[0m22:19:20.816338 [debug] [MainThread]: Command `dbt run` failed at 22:19:20.816214 after 0.06 seconds
+[0m22:19:20.816644 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1054449e0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x105444af0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x105440f50>]}
+[0m22:19:20.816898 [debug] [MainThread]: Flushing usage events
+[0m22:19:22.855817 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m14:22:45.561383 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1046f0ec0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x105e77750>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x105e77890>]}
+
+
+============================== 14:22:45.565256 | b3b92ab2-a016-4c0e-bd42-ff8bddfebf2f ==============================
+[0m14:22:45.565256 [info ] [MainThread]: Running with dbt=1.11.7
+[0m14:22:45.565916 [debug] [MainThread]: running dbt with arguments {'debug': 'False', 'empty': 'None', 'log_path': 'logs', 'warn_error': 'None', 'introspect': 'True', 'log_cache_events': 'False', 'profiles_dir': '/Users/mac/.dbt', 'quiet': 'False', 'use_experimental_parser': 'False', 'log_format': 'default', 'static_parser': 'True', 'use_colors': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'invocation_command': 'dbt debug', 'send_anonymous_usage_stats': 'True', 'fail_fast': 'False', 'partial_parse': 'True', 'write_json': 'True', 'cache_selected_only': 'False', 'version_check': 'True', 'printer_width': '80', 'no_print': 'None', 'indirect_selection': 'eager', 'target_path': 'None'}
+[0m14:22:45.574421 [info ] [MainThread]: dbt version: 1.11.7
+[0m14:22:45.574739 [info ] [MainThread]: python version: 3.13.5
+[0m14:22:45.574924 [info ] [MainThread]: python path: /Users/mac/Desktop/newnewmew/.venv/bin/python3
+[0m14:22:45.575101 [info ] [MainThread]: os info: macOS-14.5-arm64-arm-64bit-Mach-O
+[0m14:22:45.612430 [info ] [MainThread]: Using profiles dir at /Users/mac/.dbt
+[0m14:22:45.612813 [info ] [MainThread]: Using profiles.yml file at /Users/mac/.dbt/profiles.yml
+[0m14:22:45.613121 [info ] [MainThread]: Using dbt_project.yml file at /Users/mac/Desktop/newnewmew/dbt_project.yml
+[0m14:22:45.613515 [info ] [MainThread]: adapter type: postgres
+[0m14:22:45.613722 [info ] [MainThread]: adapter version: 1.10.0
+[0m14:22:45.613907 [info ] [MainThread]: Configuration:
+[0m14:22:45.614075 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m14:22:45.614231 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m14:22:45.614387 [info ] [MainThread]: Required dependencies:
+[0m14:22:45.614601 [debug] [MainThread]: Executing "git --help"
+[0m14:22:45.653256 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--super-prefix=<path>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m14:22:45.655163 [debug] [MainThread]: STDERR: "b''"
+[0m14:22:45.656710 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m14:22:45.657036 [info ] [MainThread]: Connection:
+[0m14:22:45.657249 [info ] [MainThread]:   host: localhost
+[0m14:22:45.658081 [info ] [MainThread]:   port: 5432
+[0m14:22:45.658633 [info ] [MainThread]:   user: sojan
+[0m14:22:45.658991 [info ] [MainThread]:   database: warehouse
+[0m14:22:45.659308 [info ] [MainThread]:   schema: public
+[0m14:22:45.659562 [info ] [MainThread]:   connect_timeout: 10
+[0m14:22:45.659746 [info ] [MainThread]:   role: None
+[0m14:22:45.659913 [info ] [MainThread]:   search_path: None
+[0m14:22:45.660069 [info ] [MainThread]:   keepalives_idle: 0
+[0m14:22:45.660220 [info ] [MainThread]:   sslmode: None
+[0m14:22:45.660436 [info ] [MainThread]:   sslcert: None
+[0m14:22:45.660636 [info ] [MainThread]:   sslkey: None
+[0m14:22:45.660804 [info ] [MainThread]:   sslrootcert: None
+[0m14:22:45.660960 [info ] [MainThread]:   application_name: dbt
+[0m14:22:45.661274 [info ] [MainThread]:   retries: 1
+[0m14:22:45.661845 [info ] [MainThread]: Registered adapter: postgres=1.10.0
+[0m14:22:45.722235 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m14:22:45.762340 [debug] [MainThread]: Using postgres connection "debug"
+[0m14:22:45.762665 [debug] [MainThread]: On debug: select 1 as id
+[0m14:22:45.762869 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m14:22:45.789324 [debug] [MainThread]: Postgres adapter: Got a retryable error when attempting to open a postgres connection.
+1 attempts remaining. Retrying in 0 seconds.
+Error:
+connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+connection to server at "localhost" (::1), port 5432 failed: Connection refused
+	Is the server running on that host and accepting TCP/IP connections?
+
+[0m14:22:45.793461 [debug] [MainThread]: Postgres adapter: Error running SQL: select 1 as id
+[0m14:22:45.793761 [debug] [MainThread]: Postgres adapter: Rolling back transaction.
+[0m14:22:45.793977 [debug] [MainThread]: On debug: No close available on handle
+[0m14:22:45.794203 [info ] [MainThread]:   Connection test: [[31mERROR[0m]
+
+[0m14:22:45.794470 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m14:22:45.794641 [info ] [MainThread]: Project loading failed for the following reason:
+ project path </Users/mac/Desktop/newnewmew/dbt_project.yml> not found
+
+[0m14:22:45.794816 [info ] [MainThread]: dbt was unable to connect to the specified database.
+The database returned the following error:
+
+  >Database Error
+  connection to server at "localhost" (127.0.0.1), port 5432 failed: Connection refused
+  	Is the server running on that host and accepting TCP/IP connections?
+  connection to server at "localhost" (::1), port 5432 failed: Connection refused
+  	Is the server running on that host and accepting TCP/IP connections?
+  
+
+Check your database credentials and try again. For more information, visit:
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m14:22:45.795982 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 0.28225228, "process_in_blocks": "0", "process_kernel_time": 0.208059, "process_mem_max_rss": "125501440", "process_out_blocks": "0", "process_user_time": 1.103288}
+[0m14:22:45.796308 [debug] [MainThread]: Command `dbt debug` failed at 14:22:45.796241 after 0.28 seconds
+[0m14:22:45.796522 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m14:22:45.796740 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x105f9efd0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x106630b90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x1065a0380>]}
+[0m14:22:45.797002 [debug] [MainThread]: Flushing usage events
+[0m14:22:47.032129 [debug] [MainThread]: An error was encountered while trying to flush usage events
